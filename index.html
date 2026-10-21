@@ -217,6 +217,8 @@ section{max-width:1080px;margin:0 auto;padding:56px 24px}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .pub .yr{font-family:var(--sans);font-size:12px;letter-spacing:.12em;color:var(--ink-3);font-weight:600}
 .pub .t{font-size:15.5px;line-height:1.65;margin-top:4px}
+.pub .t a{color:inherit;text-decoration:none;border-bottom:1px dashed rgba(35,32,28,.30);transition:.2s}
+.pub .t a:hover{color:var(--cinnabar);border-bottom-color:var(--cinnabar)}
 .pub .j{font-family:var(--sans);font-size:13.5px;color:var(--ink-2);margin-top:6px;font-style:italic}
 .pub .tags{margin-top:9px;display:flex;flex-wrap:wrap;gap:6px}
 .tag{
@@ -298,6 +300,17 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
   body{background:#fff}
   .reveal{opacity:1;transform:none}
 }
+
+.pub-links{margin-top:11px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pub-links a{font-family:var(--sans);font-size:12.5px;padding:5px 14px;border-radius:999px;text-decoration:none;transition:.2s;display:inline-flex;align-items:center;gap:5px}
+.pub-links a.pdf{background:var(--cinnabar);color:#fff;border:1px solid var(--cinnabar)}
+.pub-links a.pdf:hover{background:var(--cinnabar-2);border-color:var(--cinnabar-2)}
+.pub-links a.doi{border:1px solid var(--line);color:var(--ink-2);background:rgba(255,255,255,.6)}
+.pub-links a.doi:hover{border-color:var(--dai);color:var(--dai)}
+.pubx{display:block;padding:18px 20px;border-left:3px solid rgba(60,90,99,.35);background:rgba(255,255,255,.55);border-radius:0 12px 12px 0;transition:.25s}
+.pubx:hover{border-left-color:var(--dai);background:rgba(255,255,255,.85)}
+.pubx .t a{color:inherit;text-decoration:none;background-image:linear-gradient(transparent 86%,rgba(60,90,99,.3) 0);transition:.25s}
+.pubx .t a:hover{color:var(--dai)}
 </style>
 </head>
 <body>
@@ -461,7 +474,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
   <div class="sec-head"><h2>学术论文</h2><span class="en">PUBLICATIONS</span></div>
   <div class="rule"></div>
   <div class="filters">
-    <button class="on" data-f="all">全部 13</button>
+    <button class="on" data-f="all">全部 17</button>
     <button data-f="ei">EI / ESCI 收录</button>
     <button data-f="en">英文期刊</button>
     <button data-f="cn">中文期刊与会议</button>
@@ -470,97 +483,138 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
 
     <li class="pub show" data-cat="ei en">
       <div class="yr">2026</div>
-      <div class="t">A Hybrid Deep Learning Framework for Wind Power Load Forecasting with Attention-based Feature Fusion</div>
+      <div class="t"><a href="papers/01-2026-wind-power-hybrid-deep-learning-discover-applied-sciences.pdf" target="_blank" rel="noopener">A Hybrid Deep Learning Framework for Wind Power Load Forecasting with Attention-based Feature Fusion</a></div>
       <div class="j">Discover Applied Sciences（EI 源刊）</div>
       <div class="tags"><span class="tag first">通讯作者</span><span class="tag">EI</span><a class="tag doi" href="https://doi.org/10.1007/s42452-026-09133-8" target="_blank" rel="noopener">DOI 10.1007/s42452-026-09133-8 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/01-2026-wind-power-hybrid-deep-learning-discover-applied-sciences.pdf" target="_blank" rel="noopener">PDF 全文（27 页）</a><a class="doi" href="https://doi.org/10.1007/s42452-026-09133-8" target="_blank" rel="noopener">出版社官网</a></div>
     </li>
 
     <li class="pub show" data-cat="ei en">
       <div class="yr">2026</div>
-      <div class="t">Coupling Coordination Analysis of Business Capability and Sustainable Production Ability: A Case Study of a Large-Scale Power Enterprise</div>
+      <div class="t"><a href="papers/02-2026-coupling-coordination-power-enterprise-discover-sustainability.pdf" target="_blank" rel="noopener">Coupling Coordination Analysis of Business Capability and Sustainable Production Ability: A Case Study of a Large-Scale Power Enterprise</a></div>
       <div class="j">Discover Sustainability</div>
       <div class="tags"><span class="tag first">第一作者 / 通讯作者</span><span class="tag">ESCI</span><span class="tag">Scopus</span><a class="tag doi" href="https://doi.org/10.1007/s43621-026-02839-0" target="_blank" rel="noopener">DOI 10.1007/s43621-026-02839-0 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/02-2026-coupling-coordination-power-enterprise-discover-sustainability.pdf" target="_blank" rel="noopener">PDF 全文（38 页）</a><a class="doi" href="https://doi.org/10.1007/s43621-026-02839-0" target="_blank" rel="noopener">出版社官网</a></div>
     </li>
 
     <li class="pub show" data-cat="ei en">
       <div class="yr">2025</div>
-      <div class="t">Construction of Smart City and Resilient City from the Perspective of the Metropolitan Area Coupling Analysis</div>
+      <div class="t"><a href="papers/03-2025-smart-resilient-city-metropolitan-coupling-springer-lnce.pdf" target="_blank" rel="noopener">Construction of Smart City and Resilient City from the Perspective of the Metropolitan Area Coupling Analysis</a></div>
       <div class="j">Lecture Notes in Civil Engineering（ book chapter）</div>
       <div class="tags"><span class="tag first">第一作者 / 通讯作者</span><span class="tag">EI</span><a class="tag doi" href="https://doi.org/10.1007/978-981-95-1573-8_1" target="_blank" rel="noopener">DOI 10.1007/978-981-95-1573-8_1 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/03-2025-smart-resilient-city-metropolitan-coupling-springer-lnce.pdf" target="_blank" rel="noopener">PDF 全文（28 页）</a><a class="doi" href="https://doi.org/10.1007/978-981-95-1573-8_1" target="_blank" rel="noopener">出版社官网</a></div>
     </li>
 
     <li class="pub show" data-cat="en">
       <div class="yr">2024</div>
-      <div class="t">Research and Assessment on BIM Engineering Management Project Based on Open Platform</div>
+      <div class="t"><a href="papers/04-2024-bim-engineering-management-open-platform-ajage.pdf" target="_blank" rel="noopener">Research and Assessment on BIM Engineering Management Project Based on Open Platform</a></div>
       <div class="j">Academic Journal of Architecture and Geotechnical Engineering</div>
       <div class="tags"><span class="tag">国际期刊</span><a class="tag doi" href="https://doi.org/10.25236/ajage.2024.060309" target="_blank" rel="noopener">DOI 10.25236/ajage.2024.060309 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/04-2024-bim-engineering-management-open-platform-ajage.pdf" target="_blank" rel="noopener">PDF 全文（11 页）</a><a class="doi" href="https://doi.org/10.25236/ajage.2024.060309" target="_blank" rel="noopener">出版社官网</a></div>
     </li>
 
     <li class="pub show" data-cat="en">
       <div class="yr">2024</div>
-      <div class="t">Research on the Construction of School-Enterprise Joint Construction Training Bases under the Background of Industry-Education Integration</div>
+      <div class="t"><a href="papers/05-2024-school-enterprise-training-bases-industry-education-jied.pdf" target="_blank" rel="noopener">Research on the Construction of School-Enterprise Joint Construction Training Bases under the Background of Industry-Education Integration</a></div>
       <div class="j">Journal of International Education and Development</div>
       <div class="tags"><span class="tag">教改研究</span><span class="tag">项目主持</span><a class="tag link" href="https://scholar.google.com/scholar?q=Research%20on%20the%20Construction%20of%20School-Enterprise%20Joint%20Construction%20Training%20Bases%20under%20the%20Background%20of%20Industry-Education%20Integration" target="_blank" rel="noopener">学术检索 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/05-2024-school-enterprise-training-bases-industry-education-jied.pdf" target="_blank" rel="noopener">PDF 全文（14 页）</a><a class="doi" href="https://scholar.google.com/scholar?q=Research%20on%20the%20Construction%20of%20School-Enterprise%20Joint%20Construction%20Training%20Bases%20under%20the%20Background%20of%20Industry-Education%20Integration" target="_blank" rel="noopener">检索原文</a></div>
     </li>
 
     <li class="pub show" data-cat="cn">
       <div class="yr">2024</div>
-      <div class="t">基于激光点云数据的建筑物三维可视化系统</div>
+      <div class="t"><a href="papers/06-2024-building-3d-visualization-laser-point-cloud-laser-journal.pdf" target="_blank" rel="noopener">基于激光点云数据的建筑物三维可视化系统</a></div>
       <div class="j">激光杂志，2024(04)</div>
       <div class="tags"><span class="tag">中文期刊</span><span class="tag">被引 7</span><span class="tag">CNKI</span><a class="tag link" href="https://kns.cnki.net/kns8s/search?kw=%E5%9F%BA%E4%BA%8E%E6%BF%80%E5%85%89%E7%82%B9%E4%BA%91%E6%95%B0%E6%8D%AE%E7%9A%84%E5%BB%BA%E7%AD%91%E7%89%A9%E4%B8%89%E7%BB%B4%E5%8F%AF%E8%A7%86%E5%8C%96%E7%B3%BB%E7%BB%9F" target="_blank" rel="noopener">知网检索 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/06-2024-building-3d-visualization-laser-point-cloud-laser-journal.pdf" target="_blank" rel="noopener">PDF 全文（5 页）</a><a class="doi" href="https://kns.cnki.net/kns8s/search?kw=%E5%9F%BA%E4%BA%8E%E6%BF%80%E5%85%89%E7%82%B9%E4%BA%91%E6%95%B0%E6%8D%AE%E7%9A%84%E5%BB%BA%E7%AD%91%E7%89%A9%E4%B8%89%E7%BB%B4%E5%8F%AF%E8%A7%86%E5%8C%96%E7%B3%BB%E7%BB%9F" target="_blank" rel="noopener">检索原文</a></div>
     </li>
 
     <li class="pub show" data-cat="en">
       <div class="yr">2023</div>
-      <div class="t">The Research of Smart Planning and Method in Chengdu Metropolitan Area from the Perspective "Great Health"</div>
+      <div class="t"><a href="papers/07-2023-smart-planning-great-health-chengdu-ajhss.pdf" target="_blank" rel="noopener">The Research of Smart Planning and Method in Chengdu Metropolitan Area from the Perspective "Great Health"</a></div>
       <div class="j">Academic Journal of Humanities &amp; Social Sciences</div>
       <div class="tags"><span class="tag first">第一作者</span><span class="tag">CNKI 收录</span><a class="tag doi" href="https://doi.org/10.25236/ajhss.2023.060901" target="_blank" rel="noopener">DOI 10.25236/ajhss.2023.060901 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/07-2023-smart-planning-great-health-chengdu-ajhss.pdf" target="_blank" rel="noopener">PDF 全文（12 页）</a><a class="doi" href="https://doi.org/10.25236/ajhss.2023.060901" target="_blank" rel="noopener">出版社官网</a></div>
     </li>
 
     <li class="pub show" data-cat="en">
       <div class="yr">2023</div>
-      <div class="t">Research on the Townscape Management Strategy of Small Towns in Urban Suburbs — Take Dujiangyan City as An Example</div>
+      <div class="t"><a href="papers/08-2023-townscape-management-small-towns-dujiangyan.pdf" target="_blank" rel="noopener">Research on the Townscape Management Strategy of Small Towns in Urban Suburbs — Take Dujiangyan City as An Example</a></div>
       <div class="j">World Journal of Innovation and Modern Technology</div>
       <div class="tags"><span class="tag first">第一作者</span><span class="tag">CNKI 收录</span><a class="tag link" href="https://scholar.google.com/scholar?q=Research%20on%20the%20Townscape%20Management%20Strategy%20of%20Small%20Towns%20in%20Urban%20Suburbs%20%E2%80%94%20Take%20Dujiangyan%20City%20as%20An%20Example" target="_blank" rel="noopener">学术检索 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/08-2023-townscape-management-small-towns-dujiangyan.pdf" target="_blank" rel="noopener">PDF 全文（15 页）</a><a class="doi" href="https://scholar.google.com/scholar?q=Research%20on%20the%20Townscape%20Management%20Strategy%20of%20Small%20Towns%20in%20Urban%20Suburbs%20%E2%80%94%20Take%20Dujiangyan%20City%20as%20An%20Example" target="_blank" rel="noopener">检索原文</a></div>
     </li>
 
     <li class="pub show" data-cat="en">
       <div class="yr">2023</div>
-      <div class="t">Exploration of Forming an Ecological Eco-Environment Protection Planning System: Taking the Suining City as An Example</div>
+      <div class="t"><a href="https://doi.org/10.5121/civej.2023.10103" target="_blank" rel="noopener">Exploration of Forming an Ecological Eco-Environment Protection Planning System: Taking the Suining City as An Example</a></div>
       <div class="j">Civil Engineering and Urban Planning: An International Journal (CiVEJ)</div>
       <div class="tags"><span class="tag first">第一作者</span><a class="tag doi" href="https://doi.org/10.5121/civej.2023.10103" target="_blank" rel="noopener">DOI 10.5121/civej.2023.10103 ↗</a></div>
+    <div class="pub-links"><a class="doi" href="https://doi.org/10.5121/civej.2023.10103" target="_blank" rel="noopener">出版社官网</a><span class="note">暂无全文 PDF，可点击上方标题跳转出版社页面</span></div>
     </li>
 
     <li class="pub show" data-cat="en">
       <div class="yr">2022</div>
-      <div class="t">Exploration on the Preparation of Township Territorial Space Planning in the Context of Park City — Taking the Wenhua Town, Anyue County as An Example</div>
+      <div class="t"><a href="papers/10-2022-township-territorial-space-planning-park-city-civej.pdf" target="_blank" rel="noopener">Exploration on the Preparation of Township Territorial Space Planning in the Context of Park City — Taking the Wenhua Town, Anyue County as An Example</a></div>
       <div class="j">Civil Engineering and Urban Planning: An International Journal (CiVEJ)</div>
       <div class="tags"><span class="tag first">第一作者</span><span class="tag">CNKI 收录</span><a class="tag doi" href="https://doi.org/10.5121/civej.2022.9103" target="_blank" rel="noopener">DOI 10.5121/civej.2022.9103 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/10-2022-township-territorial-space-planning-park-city-civej.pdf" target="_blank" rel="noopener">PDF 全文（18 页）</a><a class="doi" href="https://doi.org/10.5121/civej.2022.9103" target="_blank" rel="noopener">出版社官网</a></div>
     </li>
 
     <li class="pub show" data-cat="cn">
       <div class="yr">2021</div>
-      <div class="t">"生态修复"视角下的海绵城市公园规划 —— 以遂宁市滨江北路水生态公园为例</div>
+      <div class="t"><a href="papers/11-2021-sponge-city-park-suining-planning-annual-conference.pdf" target="_blank" rel="noopener">"生态修复"视角下的海绵城市公园规划 —— 以遂宁市滨江北路水生态公园为例</a></div>
       <div class="j">面向高质量发展的空间治理 —— 2020 中国城市规划年会论文集（12 风景环境规划）</div>
       <div class="tags"><span class="tag first">第一作者</span><span class="tag">会议论文</span><span class="tag">被引 5</span><a class="tag link" href="https://kns.cnki.net/kns8s/search?kw=%22%E7%94%9F%E6%80%81%E4%BF%AE%E5%A4%8D%22%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B5%B7%E7%BB%B5%E5%9F%8E%E5%B8%82%E5%85%AC%E5%9B%AD%E8%A7%84%E5%88%92%20%E2%80%94%E2%80%94%20%E4%BB%A5%E9%81%82%E5%AE%81%E5%B8%82%E6%BB%A8%E6%B1%9F%E5%8C%97%E8%B7%AF%E6%B0%B4%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD%E4%B8%BA%E4%BE%8B" target="_blank" rel="noopener">知网检索 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/11-2021-sponge-city-park-suining-planning-annual-conference.pdf" target="_blank" rel="noopener">PDF 全文（12 页）</a><a class="doi" href="https://kns.cnki.net/kns8s/search?kw=%22%E7%94%9F%E6%80%81%E4%BF%AE%E5%A4%8D%22%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B5%B7%E7%BB%B5%E5%9F%8E%E5%B8%82%E5%85%AC%E5%9B%AD%E8%A7%84%E5%88%92%20%E2%80%94%E2%80%94%20%E4%BB%A5%E9%81%82%E5%AE%81%E5%B8%82%E6%BB%A8%E6%B1%9F%E5%8C%97%E8%B7%AF%E6%B0%B4%E7%94%9F%E6%80%81%E5%85%AC%E5%9B%AD%E4%B8%BA%E4%BE%8B" target="_blank" rel="noopener">检索原文</a></div>
     </li>
 
     <li class="pub show" data-cat="cn">
       <div class="yr">2019</div>
-      <div class="t">"四态合一"视角下的边境地区乡村规划 —— 以察隅县竹瓦根镇目若村为例</div>
+      <div class="t"><a href="papers/12-2019-border-village-planning-camu-annual-conference.pdf" target="_blank" rel="noopener">"四态合一"视角下的边境地区乡村规划 —— 以察隅县竹瓦根镇目若村为例</a></div>
       <div class="j">活力城乡 美好人居 —— 2019 中国城市规划年会论文集（18 乡村规划）</div>
       <div class="tags"><span class="tag">会议论文</span><span class="tag">被引 5</span><a class="tag link" href="https://kns.cnki.net/kns8s/search?kw=%22%E5%9B%9B%E6%80%81%E5%90%88%E4%B8%80%22%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E8%BE%B9%E5%A2%83%E5%9C%B0%E5%8C%BA%E4%B9%A1%E6%9D%91%E8%A7%84%E5%88%92%20%E2%80%94%E2%80%94%20%E4%BB%A5%E5%AF%9F%E9%9A%85%E5%8E%BF%E7%AB%B9%E7%93%A6%E6%A0%B9%E9%95%87%E7%9B%AE%E8%8B%A5%E6%9D%91%E4%B8%BA%E4%BE%8B" target="_blank" rel="noopener">知网检索 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/12-2019-border-village-planning-camu-annual-conference.pdf" target="_blank" rel="noopener">PDF 全文（9 页）</a><a class="doi" href="https://kns.cnki.net/kns8s/search?kw=%22%E5%9B%9B%E6%80%81%E5%90%88%E4%B8%80%22%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E8%BE%B9%E5%A2%83%E5%9C%B0%E5%8C%BA%E4%B9%A1%E6%9D%91%E8%A7%84%E5%88%92%20%E2%80%94%E2%80%94%20%E4%BB%A5%E5%AF%9F%E9%9A%85%E5%8E%BF%E7%AB%B9%E7%93%A6%E6%A0%B9%E9%95%87%E7%9B%AE%E8%8B%A5%E6%9D%91%E4%B8%BA%E4%BE%8B" target="_blank" rel="noopener">检索原文</a></div>
     </li>
 
     <li class="pub show" data-cat="cn">
       <div class="yr">2014</div>
-      <div class="t">城市的不确定性与其发展的可调控性在城市设计中的体现 —— 以四川省自贡市富顺县城区建设为例</div>
+      <div class="t"><a href="papers/13-2014-urban-uncertainty-urban-design-fushun-zhonghua-minju.pdf" target="_blank" rel="noopener">城市的不确定性与其发展的可调控性在城市设计中的体现 —— 以四川省自贡市富顺县城区建设为例</a></div>
       <div class="j">中华民居（下旬刊），2014(02)</div>
       <div class="tags"><span class="tag first">第一作者</span><span class="tag">中文期刊</span><a class="tag link" href="https://kns.cnki.net/kns8s/search?kw=%E5%9F%8E%E5%B8%82%E7%9A%84%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%E4%B8%8E%E5%85%B6%E5%8F%91%E5%B1%95%E7%9A%84%E5%8F%AF%E8%B0%83%E6%8E%A7%E6%80%A7%E5%9C%A8%E5%9F%8E%E5%B8%82%E8%AE%BE%E8%AE%A1%E4%B8%AD%E7%9A%84%E4%BD%93%E7%8E%B0%20%E2%80%94%E2%80%94%20%E4%BB%A5%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%87%AA%E8%B4%A1%E5%B8%82%E5%AF%8C%E9%A1%BA%E5%8E%BF%E5%9F%8E%E5%8C%BA%E5%BB%BA%E8%AE%BE%E4%B8%BA%E4%BE%8B" target="_blank" rel="noopener">知网检索 ↗</a></div>
+    <div class="pub-links"><a class="pdf" href="papers/13-2014-urban-uncertainty-urban-design-fushun-zhonghua-minju.pdf" target="_blank" rel="noopener">PDF 全文（2 页）</a><a class="doi" href="https://kns.cnki.net/kns8s/search?kw=%E5%9F%8E%E5%B8%82%E7%9A%84%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%E4%B8%8E%E5%85%B6%E5%8F%91%E5%B1%95%E7%9A%84%E5%8F%AF%E8%B0%83%E6%8E%A7%E6%80%A7%E5%9C%A8%E5%9F%8E%E5%B8%82%E8%AE%BE%E8%AE%A1%E4%B8%AD%E7%9A%84%E4%BD%93%E7%8E%B0%20%E2%80%94%E2%80%94%20%E4%BB%A5%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%87%AA%E8%B4%A1%E5%B8%82%E5%AF%8C%E9%A1%BA%E5%8E%BF%E5%9F%8E%E5%8C%BA%E5%BB%BA%E8%AE%BE%E4%B8%BA%E4%BE%8B" target="_blank" rel="noopener">检索原文</a></div>
     </li>
 
-  </ul>
-  <p style="margin-top:18px;font-family:var(--sans);font-size:13px;color:var(--ink-3)">论文完整列表另见 ORCID 与 CNKI 作者主页；被引数据来自 CNKI 作者知网节。</p>
+  <li class="pubx">
+      <div class="yr">2025</div>
+      <div class="t"><a href="papers/extra-2025-suining-old-city-renewal-ssr.pdf" target="_blank" rel="noopener">Sustainable Renewal of the Old City: Planning Practices and Institutional Innovation in Suining, China</a></div>
+      <div class="j">Scientific and Social Research, 2025, 7(10): 91-109（肖姝婷、李瀚源*、罗其业）</div>
+      <div class="tags"><span class="tag first">通讯作者</span><span class="tag">开放获取</span></div>
+      <div class="pub-links"><a class="pdf" href="papers/extra-2025-suining-old-city-renewal-ssr.pdf" target="_blank" rel="noopener">PDF 全文（19 页）</a></div>
+    </li>
+<li class="pubx">
+      <div class="yr">2025</div>
+      <div class="t"><a href="papers/extra-2025-tianfu-tcm-city-urban-design-park-city-ssr.pdf" target="_blank" rel="noopener">Urban Design of Tianfu Chinese Medicine City from the Perspective of Park City</a></div>
+      <div class="j">Scientific and Social Research, 2025, 7(10): 286-297（李瀚源）</div>
+      <div class="tags"><span class="tag first">独著</span><span class="tag">开放获取</span></div>
+      <div class="pub-links"><a class="pdf" href="papers/extra-2025-tianfu-tcm-city-urban-design-park-city-ssr.pdf" target="_blank" rel="noopener">PDF 全文（12 页）</a></div>
+    </li>
+<li class="pubx">
+      <div class="yr">2014</div>
+      <div class="t"><a href="papers/extra-2014-digital-empowerment-english-learning-kongzhongmeiyu.pdf" target="_blank" rel="noopener">"一带一路"倡议背景下高校工程学生"数字赋能"学习英语技能研究</a></div>
+      <div class="j">空中美语，2014(10)：205-208（李翠翠、李瀚源）</div>
+      <div class="tags"><span class="tag">合著</span></div>
+      <div class="pub-links"><a class="pdf" href="papers/extra-2014-digital-empowerment-english-learning-kongzhongmeiyu.pdf" target="_blank" rel="noopener">PDF 全文（4 页）</a></div>
+    </li>
+<li class="pubx">
+      <div class="yr">2014</div>
+      <div class="t"><a href="papers/extra-2014-historic-city-preservation-fragment.pdf" target="_blank" rel="noopener">历史名城保护与景观设计（存档短文）</a></div>
+      <div class="j">应用技术与设计，2014(10)</div>
+      <div class="tags"><span class="tag">短文存档</span></div>
+      <div class="pub-links"><a class="pdf" href="papers/extra-2014-historic-city-preservation-fragment.pdf" target="_blank" rel="noopener">PDF 全文（1 页）</a></div>
+    </li>
+</ul>
+  <p style="margin-top:18px;font-family:var(--sans);font-size:13px;color:var(--ink-3)">点击标题或「PDF 全文」按钮可直接打开论文全文；被引数据来自 CNKI 作者知网节，完整列表另见 ORCID 与 CNKI 主页。</p>
 </section>
 
 <section id="proj" class="reveal">
