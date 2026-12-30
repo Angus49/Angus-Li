@@ -200,6 +200,19 @@ section{max-width:1080px;margin:0 auto;padding:56px 24px}
 .field p{font-size:14px;color:var(--ink-2);font-family:var(--sans);line-height:1.75}
 
 /* ---------- 过滤按钮 ---------- */
+.ms-jump{display:inline-flex;align-items:center;padding:6px 10px;font:500 13.5px var(--sans);text-decoration:underline;text-underline-offset:4px}
+#manuscripts{scroll-margin-top:68px;padding-top:22px}
+#manuscripts .sec-head{flex-wrap:wrap;gap:8px 16px;margin-bottom:22px}
+.ms-list{list-style:none}
+.ms-list li{display:grid;grid-template-columns:155px minmax(0,1fr);align-items:baseline;gap:6px 18px;padding:18px 0;border-top:1px solid var(--line);break-inside:avoid}
+.ms-list li:first-child{padding-top:0;border:0}
+.ms-list li:last-child{padding-bottom:0}
+.ms-desc{display:flex;flex-direction:column;align-items:flex-start;gap:5px;font:13px/1.5 var(--sans);color:var(--ink-3)}
+.ms-desc strong{font-weight:600;color:var(--cinnabar)}
+.ms-desc .ms-draft{color:var(--ink-2)}
+.ms-title{font-size:16px;line-height:1.65;color:var(--ink);overflow-wrap:anywhere}
+#proj .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:720px){.ms-list li,#proj .grid{grid-template-columns:1fr}.ms-desc{flex-direction:row;flex-wrap:wrap;gap:6px 16px}.ms-title{font-size:15px}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .filters button{
   font-family:var(--sans);font-size:13.5px;padding:7px 16px;border-radius:999px;cursor:pointer;
@@ -484,6 +497,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
     <button data-f="ei">EI / ESCI 收录</button>
     <button data-f="en">英文期刊</button>
     <button data-f="cn">中文期刊与会议</button>
+    <a class="ms-jump" href="#manuscripts">查看在投与拟稿论文 ↓</a>
   </div>
   <ul class="pub-list" id="pubList">
 
@@ -623,6 +637,33 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
   <p style="margin-top:18px;font-family:var(--sans);font-size:13px;color:var(--ink-3)">点击标题或「PDF 全文」按钮可直接打开论文全文；被引数据来自 CNKI 作者知网节，完整列表另见 ORCID 与 CNKI 主页。</p>
 </section>
 
+<section id="manuscripts" class="reveal" aria-labelledby="ms-heading">
+  <div class="sec-head"><h2 id="ms-heading">在投与拟稿论文</h2><span class="en">MANUSCRIPTS</span></div>
+  <div class="rule"></div>
+  <ul class="card ms-list">
+    <li>
+      <div class="ms-desc"><strong>已投稿</strong><span>城市规划</span></div>
+      <p class="ms-title">从覆盖到公平：成都滨水空间的步行与骑行可达性及等级与服务错配研究</p>
+    </li>
+    <li>
+      <div class="ms-desc"><strong>已投稿</strong><span>城市规划</span></div>
+      <p class="ms-title">目的地分组如何影响滨水空间步行可达性不平等的测度——以遂宁市为例</p>
+    </li>
+    <li>
+      <div class="ms-desc"><strong class="ms-draft">拟稿中</strong><span>电力管理</span></div>
+      <p class="ms-title">中国电力企业绿色创新的组态路径研究——基于 NCA 与 fsQCA 的分析</p>
+    </li>
+    <li>
+      <div class="ms-desc"><strong class="ms-draft">拟稿中</strong><span>电力管理</span></div>
+      <p class="ms-title">从协调度到障碍诊断：基于可解释机器学习的电力企业低碳转型持续性障碍识别</p>
+    </li>
+    <li>
+      <div class="ms-desc"><strong class="ms-draft">拟稿中</strong><span>电力管理</span></div>
+      <p class="ms-title">绿色转型与战略韧性：中国电力企业如何应对疫情与制裁的复合冲击</p>
+    </li>
+  </ul>
+</section>
+
 <section id="proj" class="reveal">
   <div class="sec-head"><h2>科研项目</h2><span class="en">RESEARCH PROJECTS</span></div>
   <div class="rule"></div>
@@ -657,10 +698,16 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;
       <p>以建筑类职业院校为例，构建人工智能职业教育指数（AI-VEI），通过 12 项指标评估人工智能在课程教学、师资培养和校企实践中的应用程度。 <a href="https://angus49.github.io/Angus-Li/papers/extra-2026-ai-penetration-vocational-construction-education-ief-v4i10.pdf" target="_blank" rel="noopener">成果论文（PDF）</a></p>
       <div class="meta">项目主持人 · 四川省职业技术教育学会<br>Y251178 <span class="badge">结题准备中</span></div>
     </div>
-    <div class="card item" id="chengdu-waterfront" style="grid-column:1 / -1;scroll-margin-top:96px">
+    <div class="card item" id="chengdu-waterfront" style="scroll-margin-top:96px">
       <h3><span class="no">07</span>基于空间可达性的成都滨水文化空间规划建设评价研究</h3>
       <p>研究成都三环内的居民步行 15 分钟能到达哪些滨水文化空间，比较不同等级公园覆盖的居民人数，为公园选址和步行路线优化提供依据。</p>
-      <div class="meta">项目负责人 · 成都水生态文明建设研究基地 · 2023–2024 年度研究项目 <span class="badge">相关论文正在向 SCI 期刊投稿</span></div>
+      <div class="meta">项目负责人 · 成都水生态文明建设研究基地 · 2023–2024 年度研究项目<br>SST2023-2024-29 <span class="badge">相关论文已向 SCI 期刊投稿</span></div>
+    </div>
+    <div class="card item" id="DY26QN16" style="scroll-margin-top:96px">
+      <h3><span class="no">08</span>城市更新中公共服务设施覆盖缺口识别与补点管养衔接研究——以德阳中心城区旧城核心区为例</h3>
+      <p>研究德阳旧城核心区哪些街区的居民难以就近使用公共服务设施，据此确定新增设施的选址和建设顺序，并明确建成后的管理与维护责任。</p>
+      <div class="meta">项目负责人 · 2026 年德阳市哲学社会科学规划“青年人才担纲领题”专项 · 年度重点项目<br>DY26QN16 <span class="badge">已立项</span></div>
+      <div class="meta"><a href="https://www.dysskl.cn/showview.asp?id=4446" target="_blank" rel="noopener">立项通知 ↗</a> · 资助安排为每项首拨 6,000 元，余款按结项评审等次拨付。</div>
     </div>
   </div>
 </section>
